@@ -1,0 +1,136 @@
+{
+  "accessibility": {
+    "focus": "Visible focus rings with high contrast ring-2 ring-emerald-400 on all interactive buttons, inputs, and links.",
+    "hit_targets": "Minimum 44x44px touch targets on mobile and desktop action buttons.",
+    "min_text": "Text meets WCAG AA standards with large headings and readable body text in slate-100 on slate-950."
+  },
+  "colors": {
+    "mode": "dark",
+    "semantic": {
+      "error": "#ef4444",
+      "info": "#3b82f6",
+      "success": "#10b981",
+      "warning": "#f59e0b"
+    },
+    "surfaces": [
+      {
+        "bg": "#090d16",
+        "contrast_muted": 4.5,
+        "contrast_text": 12.8,
+        "muted_text": "#94a3b8",
+        "name": "page",
+        "text": "#f8fafc"
+      },
+      {
+        "bg": "#0f172a",
+        "contrast_muted": 4.1,
+        "contrast_text": 11.5,
+        "muted_text": "#94a3b8",
+        "name": "card",
+        "text": "#f1f5f9"
+      },
+      {
+        "bg": "#059669",
+        "contrast_muted": 3.2,
+        "contrast_text": 9.5,
+        "muted_text": "#d1fae5",
+        "name": "primary_button",
+        "text": "#ffffff"
+      }
+    ]
+  },
+  "components": {
+    "buttons": "Primary button uses emerald-600 with hover to emerald-500, shadow glow, and focus ring. Secondary button uses slate-900 border slate-700.",
+    "cards": "Rounded-3xl cards with 1px border in slate-800 and emerald ambient glow.",
+    "icons": "Lucide React icons for intuitive navigation, download, sharing, and mobile/desktop preview states.",
+    "inputs": "Shadcn-styled controls with clean focus states.",
+    "radius": "rounded-2xl to rounded-3xl organic curvature matching natural dairy theme."
+  },
+  "direction": {
+    "rationale": "Organic \u0026 Earthy archetype fused with modern SaaS marketing page standards, featuring multilingual support for Arabic, English, and Indonesian.",
+    "summary": "A public shareable product page for 'قمر الشرق كفير 250 مل' featuring live email design previews, downloadable ZIP package, and instant share options without login friction."
+  },
+  "entry_surfaces": {
+    "auth": "Public page - no authentication required. Accessible instantly via public link.",
+    "hero": "Immersive product showcase highlighting Qamar Al Sharq Kefir 250ml with organic probiotic badges, high-resolution product imagery, shareable link trigger, and instant download buttons."
+  },
+  "file_path": "/app/design_guidelines.json",
+  "imagery": {
+    "direction": "Clean, artisanal dairy photography with rich emerald accents and soft background glows.",
+    "slots": [
+      {
+        "slot": "product_hero",
+        "treatment": "Rounded container with subtle border and ambient emerald glow",
+        "url": "https://images.unsplash.com/photo-1639151082235-406d8eb262b9"
+      },
+      {
+        "slot": "email_preview",
+        "treatment": "Mock client window with mobile and desktop responsive toggle",
+        "url": "https://images.unsplash.com/photo-1581868164904-77b124b80242"
+      }
+    ]
+  },
+  "layout": {
+    "alignment": "mixed",
+    "density": "comfortable",
+    "grid": "grid-cols-1 md:grid-cols-12 gap-8 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "sections": [
+      {
+        "composition": "Sticky navbar with brand identity, language switcher, and share button",
+        "mobile": "compact flex header",
+        "name": "Header"
+      },
+      {
+        "composition": "Hero grid with product copy, highlights, ingredients, nutrition, and product visual card",
+        "mobile": "stacked single column",
+        "name": "Product Hero"
+      },
+      {
+        "composition": "Email campaign package section with mobile/desktop view switcher and in-page HTML preview",
+        "mobile": "stacked preview frame",
+        "name": "Email Campaign Preview"
+      },
+      {
+        "composition": "Footer with copyright and quick actions",
+        "mobile": "centered stacked footer",
+        "name": "Footer"
+      }
+    ]
+  },
+  "motion": {
+    "entrance": "Smooth fade-in and scale-up using Tailwind transitions and Framer Motion primitives.",
+    "hover": "Subtle scale transform and color transition on interactive buttons and cards.",
+    "principles": "Purposeful motion that guides attention to the download ZIP and share actions without distraction.",
+    "reduced_motion": "Respects prefers-reduced-motion by disabling non-essential transitions."
+  },
+  "release_rules": [
+    "Must include public shareable link without login requirement.",
+    "Must support Arabic, English, and Indonesian language switching.",
+    "Must include in-page preview and downloadable ZIP asset for email design."
+  ],
+  "typography": {
+    "families": [
+      {
+        "family": "Plus Jakarta Sans",
+        "import_line": "@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800\u0026display=swap');",
+        "role": "display",
+        "why": "Clean, modern, highly legible across Arabic, English, and Indonesian alphabets."
+      },
+      {
+        "family": "IBM Plex Sans Arabic",
+        "import_line": "@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700\u0026display=swap');",
+        "role": "body",
+        "why": "Exceptional clarity and readability for Arabic copy."
+      }
+    ],
+    "numerals": "tabular figures using font-mono for stats and SKU codes",
+    "scale": {
+      "body": "text-base leading-relaxed",
+      "display": "text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight",
+      "h1": "text-3xl sm:text-4xl font-bold tracking-tight",
+      "h2": "text-2xl sm:text-3xl font-bold",
+      "h3": "text-xl sm:text-2xl font-semibold",
+      "small": "text-xs sm:text-sm text-slate-400"
+    }
+  }
+}
